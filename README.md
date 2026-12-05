@@ -14,11 +14,11 @@ x install kubie
 
 ## Code insight
 
-Total: **2,515** lines of code across **33** files in the top 5 languages.
+Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,318 | 29 | 372 | 28 |
+| Rust | 2,332 | 29 | 372 | 28 |
 | Svg | 62 | 1 | 0 | 1 |
 | Toml | 52 | 0 | 5 | 2 |
 | Fish | 42 | 3 | 15 | 1 |
@@ -32,38 +32,38 @@ Total: **2,515** lines of code across **33** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.28.0` (2026-05-25)
-- **Last commit**: 2026-10-17
+- **Latest**: `v0.28.1` (2026-12-05)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 2,676 · **Forks**: 132 · **Open issues**: 115 · **Contributors**: 38
+- **Stars**: 2,674 · **Forks**: 132 · **Open issues**: 115 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 156 · **Open PRs**: 16 · **Closed issues**: 65 · **Open issues**: 50 · **Commits**: 331
+- **Releases**: 52 · **Merged PRs**: 157 · **Open PRs**: 15 · **Closed issues**: 65 · **Open issues**: 50 · **Commits**: 334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 1 | 2 | 0 | 2 | 1 |
-| 90d | 2026-09-05 | 0 | 1 | 6 | 0 | 2 | 1 |
-| last180d | 2026-06-07 | 0 | 6 | 6 | 0 | 4 | 6 |
-| 360d | 2025-12-09 | 3 | 21 | 9 | 4 | 6 | 33 |
-| last720d | 2024-12-14 | 8 | 48 | 9 | 9 | 11 | 65 |
+| 30d | 2026-11-05 | 1 | 1 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-06 | 1 | 2 | 1 | 0 | 2 | 4 |
+| 90d | 2026-09-06 | 1 | 2 | 5 | 0 | 2 | 4 |
+| last180d | 2026-06-08 | 1 | 7 | 5 | 0 | 4 | 9 |
+| 360d | 2025-12-10 | 4 | 22 | 8 | 4 | 6 | 36 |
+| last720d | 2024-12-15 | 9 | 49 | 8 | 9 | 11 | 68 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [kubie-darwin-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-darwin-amd64) | 6.4 MiB | `native/darwin/x64` |
-| [kubie-darwin-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-darwin-arm64) | 5.4 MiB | `native/darwin/arm64` |
-| [kubie-linux-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-amd64) | 7.0 MiB | `native/linux/x64` |
-| [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
-| [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-arm64) | 5.5 MiB | `native/linux/arm64` |
+| [kubie-darwin-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-amd64) | 5.4 MiB | `native/darwin/x64` |
+| [kubie-darwin-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-arm64) | 5.0 MiB | `native/darwin/arm64` |
+| [kubie-linux-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-amd64) | 6.1 MiB | `native/linux/x64` |
+| [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
+| [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64) | 5.1 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:24:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:41:29Z._

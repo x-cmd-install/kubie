@@ -14,11 +14,11 @@ x install kubie
 
 ## 代码洞察
 
-合计: **2,515** 行代码（覆盖前 5 种语言、共 **33** 个文件）。
+合计: **2,529** 行代码（覆盖前 5 种语言、共 **33** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 2,318 | 29 | 372 | 28 |
+| Rust | 2,332 | 29 | 372 | 28 |
 | Svg | 62 | 1 | 0 | 1 |
 | Toml | 52 | 0 | 5 | 2 |
 | Fish | 42 | 3 | 15 | 1 |
@@ -32,38 +32,38 @@ x install kubie
 
 ## 发布
 
-- **最新版本**: `v0.28.0` (2026-05-25)
-- **最近提交**: 2026-10-17
+- **最新版本**: `v0.28.1` (2026-12-05)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 2,676 · **Fork**: 132 · **开放 issue**: 115 · **贡献者**: 38
+- **Star**: 2,674 · **Fork**: 132 · **开放 issue**: 115 · **贡献者**: 38
 
 ## 累计统计
 
-- **发布数**: 51 · **已合并 PR**: 156 · **开放 PR**: 16 · **已关闭 issue**: 65 · **开放 issue**: 50 · **提交数**: 331
+- **发布数**: 52 · **已合并 PR**: 157 · **开放 PR**: 15 · **已关闭 issue**: 65 · **开放 issue**: 50 · **提交数**: 334
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 1 | 2 | 0 | 2 | 1 |
-| 90d | 2026-09-05 | 0 | 1 | 6 | 0 | 2 | 1 |
-| last180d | 2026-06-07 | 0 | 6 | 6 | 0 | 4 | 6 |
-| 360d | 2025-12-09 | 3 | 21 | 9 | 4 | 6 | 33 |
-| last720d | 2024-12-14 | 8 | 48 | 9 | 9 | 11 | 65 |
+| 30d | 2026-11-05 | 1 | 1 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-06 | 1 | 2 | 1 | 0 | 2 | 4 |
+| 90d | 2026-09-06 | 1 | 2 | 5 | 0 | 2 | 4 |
+| last180d | 2026-06-08 | 1 | 7 | 5 | 0 | 4 | 9 |
+| 360d | 2025-12-10 | 4 | 22 | 8 | 4 | 6 | 36 |
+| last720d | 2024-12-15 | 9 | 49 | 8 | 9 | 11 | 68 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [kubie-darwin-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-darwin-amd64) | 6.4 MiB | `native/darwin/x64` |
-| [kubie-darwin-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-darwin-arm64) | 5.4 MiB | `native/darwin/arm64` |
-| [kubie-linux-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-amd64) | 7.0 MiB | `native/linux/x64` |
-| [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
-| [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.0/kubie-linux-arm64) | 5.5 MiB | `native/linux/arm64` |
+| [kubie-darwin-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-amd64) | 5.4 MiB | `native/darwin/x64` |
+| [kubie-darwin-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-arm64) | 5.0 MiB | `native/darwin/arm64` |
+| [kubie-linux-amd64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-amd64) | 6.1 MiB | `native/linux/x64` |
+| [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
+| [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64) | 5.1 MiB | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ kubie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:24:24Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:41:30Z._
