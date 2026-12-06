@@ -1,14 +1,3 @@
-- repo: nix_stable_24_11
-  srcname: kubie
-  visiblename: kubie
-  version: 0.24.0
-  origversion: null
-  status: outdated
-  summary: Shell independent context and namespace switcher for kubectl
-  maintainers:
-    - mat@marini.ca
-  licenses:
-    - Zlib
 - repo: alpine_3_21
   subrepo: community
   srcname: kubie
@@ -33,17 +22,6 @@
   summary: Bash completions for kubie
   maintainers:
     - lauri@hacktheplanet.fi
-  licenses:
-    - Zlib
-- repo: nix_stable_25_05
-  srcname: kubie
-  visiblename: kubie
-  version: 0.25.2
-  origversion: null
-  status: outdated
-  summary: Shell independent context and namespace switcher for kubectl
-  maintainers:
-    - mat@marini.ca
   licenses:
     - Zlib
 - repo: alpine_3_21
@@ -137,6 +115,17 @@
     - lauri@hacktheplanet.fi
   licenses:
     - Zlib
+- repo: nix_stable_26_11
+  srcname: kubie
+  visiblename: kubie
+  version: 0.28.0
+  origversion: null
+  status: outdated
+  summary: Shell independent context and namespace switcher for kubectl
+  maintainers:
+    - mat@marini.ca
+  licenses:
+    - Zlib
 - repo: alpine_3_24
   subrepo: community
   srcname: kubie
@@ -174,17 +163,6 @@
   summary: Fish completions for kubie
   maintainers:
     - lauri@hacktheplanet.fi
-  licenses:
-    - Zlib
-- repo: nix_stable_25_11
-  srcname: kubie
-  visiblename: kubie
-  version: 0.26.0
-  origversion: null
-  status: outdated
-  summary: Shell independent context and namespace switcher for kubectl
-  maintainers:
-    - mat@marini.ca
   licenses:
     - Zlib
 - repo: alpine_3_24
@@ -200,6 +178,58 @@
     - lauri@hacktheplanet.fi
   licenses:
     - Zlib
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubie
+  binname: kubie
+  visiblename: kubie
+  version: 0.28.0
+  origversion: 0.28.0-r1
+  status: outdated
+  summary: A more powerful alternative to kubectx and kubens
+  maintainers:
+    - lauri@hacktheplanet.fi
+  licenses:
+    - Zlib
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubie
+  binname: kubie-bash-completion
+  visiblename: kubie-bash-completion
+  version: 0.28.0
+  origversion: 0.28.0-r1
+  status: outdated
+  summary: Bash completions for kubie
+  maintainers:
+    - lauri@hacktheplanet.fi
+  licenses:
+    - Zlib
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubie
+  binname: kubie-fish-completion
+  visiblename: kubie-fish-completion
+  version: 0.28.0
+  origversion: 0.28.0-r1
+  status: outdated
+  summary: Fish completions for kubie
+  maintainers:
+    - lauri@hacktheplanet.fi
+  licenses:
+    - Zlib
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kubie
+  binname: kubie-zsh-completion
+  visiblename: kubie-zsh-completion
+  version: 0.28.0
+  origversion: 0.28.0-r1
+  status: outdated
+  summary: Zsh completions for kubie
+  maintainers:
+    - lauri@hacktheplanet.fi
+  licenses:
+    - Zlib
 - repo: alpine_edge
   subrepo: community
   srcname: kubie
@@ -207,7 +237,7 @@
   visiblename: kubie
   version: 0.28.0
   origversion: 0.28.0-r1
-  status: newest
+  status: outdated
   summary: A more powerful alternative to kubectx and kubens
   maintainers:
     - lauri@hacktheplanet.fi
@@ -220,10 +250,21 @@
   visiblename: kubie-bash-completion
   version: 0.28.0
   origversion: 0.28.0-r1
-  status: newest
+  status: outdated
   summary: Bash completions for kubie
   maintainers:
     - lauri@hacktheplanet.fi
+  licenses:
+    - Zlib
+- repo: nix_unstable
+  srcname: kubie
+  visiblename: kubie
+  version: 0.28.0
+  origversion: null
+  status: outdated
+  summary: Shell independent context and namespace switcher for kubectl
+  maintainers:
+    - mat@marini.ca
   licenses:
     - Zlib
 - repo: alpine_edge
@@ -233,7 +274,7 @@
   visiblename: kubie-fish-completion
   version: 0.28.0
   origversion: 0.28.0-r1
-  status: newest
+  status: outdated
   summary: Fish completions for kubie
   maintainers:
     - lauri@hacktheplanet.fi
@@ -246,7 +287,7 @@
   visiblename: kubie-zsh-completion
   version: 0.28.0
   origversion: 0.28.0-r1
-  status: newest
+  status: outdated
   summary: Zsh completions for kubie
   maintainers:
     - lauri@hacktheplanet.fi
@@ -257,8 +298,8 @@
   srcname: kubie
   binname: kubie
   visiblename: kubie
-  version: 0.28.0
-  origversion: 0.28.0-1
+  version: 0.28.1
+  origversion: 0.28.1-1
   status: newest
   summary: A more powerful alternative to kubectx and kubens
   licenses:
@@ -269,7 +310,7 @@
   visiblename: sysutils/kubie
   version: 0.28.0
   origversion: 0.28.0_3
-  status: newest
+  status: outdated
   summary: Kubernetes context switching
   maintainers:
     - dutra@freebsd.org
@@ -278,7 +319,7 @@
 - repo: homebrew
   srcname: kubie
   visiblename: kubie
-  version: 0.28.0
+  version: 0.28.1
   origversion: null
   status: newest
   summary: Much more powerful alternative to kubectx and kubens
@@ -295,7 +336,7 @@
   visiblename: kubie
   version: 0.28.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A more powerful alternative to kubectx and kubens
   maintainers:
     - herbygillot@github
@@ -310,7 +351,7 @@
   visiblename: kubie
   version: 0.28.0
   origversion: 0.28.0-1
-  status: newest
+  status: outdated
   summary: A more powerful alternative to kubectx and kubens
   licenses:
     - custom:zlib
@@ -321,7 +362,7 @@
   visiblename: kubie
   version: 0.28.0
   origversion: 0.28.0-1
-  status: newest
+  status: outdated
   summary: A more powerful alternative to kubectx and kubens
   licenses:
     - custom:zlib
@@ -332,7 +373,7 @@
   visiblename: kubie
   version: 0.28.0
   origversion: 0.28.0-1
-  status: newest
+  status: outdated
   summary: A more powerful alternative to kubectx and kubens
   licenses:
     - custom:zlib
@@ -340,6 +381,39 @@
   srcname: kubie
   visiblename: kubie
   version: 0.23.0
+  origversion: null
+  status: outdated
+  summary: Shell independent context and namespace switcher for kubectl
+  maintainers:
+    - mat@marini.ca
+  licenses:
+    - Zlib
+- repo: nix_stable_24_11
+  srcname: kubie
+  visiblename: kubie
+  version: 0.24.0
+  origversion: null
+  status: outdated
+  summary: Shell independent context and namespace switcher for kubectl
+  maintainers:
+    - mat@marini.ca
+  licenses:
+    - Zlib
+- repo: nix_stable_25_05
+  srcname: kubie
+  visiblename: kubie
+  version: 0.25.2
+  origversion: null
+  status: outdated
+  summary: Shell independent context and namespace switcher for kubectl
+  maintainers:
+    - mat@marini.ca
+  licenses:
+    - Zlib
+- repo: nix_stable_25_11
+  srcname: kubie
+  visiblename: kubie
+  version: 0.26.0
   origversion: null
   status: outdated
   summary: Shell independent context and namespace switcher for kubectl
@@ -358,17 +432,6 @@
     - mat@marini.ca
   licenses:
     - Zlib
-- repo: nix_unstable
-  srcname: kubie
-  visiblename: kubie
-  version: 0.28.0
-  origversion: null
-  status: newest
-  summary: Shell independent context and namespace switcher for kubectl
-  maintainers:
-    - mat@marini.ca
-  licenses:
-    - Zlib
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: kubie
@@ -381,20 +444,9 @@
   visiblename: kubie
   version: 0.28.0
   origversion: 0.28.0-1.4
-  status: newest
+  status: outdated
   summary: A Kubernetes context switcher
   licenses:
     - Zlib
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: kubie
-  binname: kubie
-  visiblename: kubie
-  version: 0.28.0
-  origversion: 0.28.0-1
-  status: newest
-  summary: A more powerful alternative to kubectx and kubens
-  licenses:
-    - custom:zlib
