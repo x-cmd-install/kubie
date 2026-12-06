@@ -38,22 +38,22 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,674 · **Forks**: 132 · **Open issues**: 115 · **Contributors**: 38
+- **Stars**: 2,675 · **Forks**: 132 · **Open issues**: 115 · **Contributors**: 38
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 157 · **Open PRs**: 15 · **Closed issues**: 65 · **Open issues**: 50 · **Commits**: 334
+- **Releases**: 52 · **Merged PRs**: 157 · **Open PRs**: 16 · **Closed issues**: 65 · **Open issues**: 50 · **Commits**: 334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-06 | 1 | 2 | 1 | 0 | 2 | 4 |
-| 90d | 2026-09-06 | 1 | 2 | 5 | 0 | 2 | 4 |
-| last180d | 2026-06-08 | 1 | 7 | 5 | 0 | 4 | 9 |
-| 360d | 2025-12-10 | 4 | 22 | 8 | 4 | 6 | 36 |
-| last720d | 2024-12-15 | 9 | 49 | 8 | 9 | 11 | 68 |
+| 30d | 2026-11-06 | 1 | 1 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 2 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 1 | 2 | 6 | 0 | 2 | 0 |
+| last180d | 2026-06-09 | 1 | 7 | 6 | 0 | 4 | 0 |
+| 360d | 2025-12-11 | 4 | 22 | 9 | 4 | 6 | 0 |
+| last720d | 2024-12-16 | 9 | 48 | 9 | 8 | 11 | 68 |
 
 ## Release assets
 
@@ -65,6 +65,18 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 | [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
 | [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64) | 5.1 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/kubie). **2** are ✅ on the latest upstream release, **34** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.28.1` | ✅ latest |
+| Homebrew | `0.28.1` | ✅ latest |
+| Nix unstable | `0.28.0` | ⚠️ outdated |
+| Alpine edge | `0.28.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.28.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubie` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +86,4 @@ Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:41:29Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:24:11Z._
