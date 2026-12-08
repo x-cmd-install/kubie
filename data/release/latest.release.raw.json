@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5655336,
       "digest": "sha256:9ff69bf0656ea18a48c381875125d37a8a09c0deb89dc1d270d81d00bb833efb",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-05T05:56:13Z",
       "updated_at": "2026-12-05T05:56:14Z",
       "browser_download_url": "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5270624,
       "digest": "sha256:60f9c832819dc129c017238b2ea2286c5aee2717a2441ed8bc922c9268402428",
-      "download_count": 11,
+      "download_count": 50,
       "created_at": "2026-12-05T05:56:28Z",
       "updated_at": "2026-12-05T05:56:29Z",
       "browser_download_url": "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6356456,
       "digest": "sha256:9586a0d1014202e193f3f8c04537007ac87f874518f29f8c9be03f1d2de43c62",
-      "download_count": 43,
+      "download_count": 285,
       "created_at": "2026-12-05T05:55:36Z",
       "updated_at": "2026-12-05T05:55:36Z",
       "browser_download_url": "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5319520,
       "digest": "sha256:d2677f344e3bf0691795b79c7d03c602db6e5fbece03537f89f8c722c262303a",
-      "download_count": 9,
+      "download_count": 22,
       "created_at": "2026-12-05T05:56:40Z",
       "updated_at": "2026-12-05T05:56:41Z",
       "browser_download_url": "https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64"
