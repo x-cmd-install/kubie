@@ -48,12 +48,12 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 3 | 0 | 0 | 3 |
-| last60d | 2026-10-26 | 1 | 1 | 4 | 0 | 1 | 3 |
-| 90d | 2026-09-26 | 1 | 2 | 6 | 0 | 2 | 4 |
-| last180d | 2026-06-28 | 1 | 7 | 8 | 0 | 4 | 9 |
-| 360d | 2025-12-30 | 3 | 18 | 10 | 4 | 6 | 32 |
-| last720d | 2025-01-04 | 9 | 47 | 11 | 7 | 11 | 68 |
+| 30d | 2026-11-26 | 1 | 1 | 3 | 0 | 0 | 3 |
+| last60d | 2026-10-27 | 1 | 1 | 4 | 0 | 1 | 3 |
+| 90d | 2026-09-27 | 1 | 2 | 6 | 0 | 2 | 4 |
+| last180d | 2026-06-29 | 1 | 7 | 8 | 0 | 4 | 9 |
+| 360d | 2025-12-31 | 3 | 18 | 10 | 4 | 6 | 32 |
+| last720d | 2025-01-05 | 9 | 47 | 11 | 7 | 11 | 68 |
 
 ## Release assets
 
@@ -65,6 +65,18 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 | [kubie-linux-arm32](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm32) | 4.7 MiB | `native/linux/arm` |
 | [kubie-linux-arm64](https://github.com/kubie-org/kubie/releases/download/v0.28.1/kubie-linux-arm64) | 5.1 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/kubie). **11** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.28.1` | ✅ latest |
+| Homebrew | `0.28.1` | ✅ latest |
+| Nix unstable | `0.28.0` | ⚠️ outdated |
+| Alpine edge | `0.28.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.28.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubie` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +86,4 @@ Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:22:14Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:52:43Z._
