@@ -38,7 +38,7 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,690 · **Forks**: 134 · **Open issues**: 115 · **Contributors**: 38
+- **Stars**: 2,691 · **Forks**: 134 · **Open issues**: 115 · **Contributors**: 38
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 1 | 3 | 0 | 0 | 3 |
-| last60d | 2026-10-29 | 1 | 1 | 4 | 0 | 1 | 3 |
-| 90d | 2026-09-29 | 1 | 2 | 6 | 0 | 2 | 4 |
-| last180d | 2026-07-01 | 1 | 7 | 8 | 0 | 4 | 8 |
-| 360d | 2026-01-02 | 3 | 18 | 10 | 4 | 6 | 32 |
-| last720d | 2025-01-07 | 9 | 46 | 11 | 7 | 11 | 68 |
+| 30d | 2026-11-29 | 1 | 1 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 1 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 1 | 2 | 4 | 0 | 2 | 0 |
+| last180d | 2026-07-02 | 1 | 7 | 8 | 0 | 4 | 0 |
+| 360d | 2026-01-03 | 3 | 18 | 10 | 4 | 6 | 0 |
+| last720d | 2025-01-08 | 9 | 46 | 11 | 7 | 11 | 68 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:29:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:29Z._
