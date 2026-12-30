@@ -48,12 +48,12 @@ Total: **2,529** lines of code across **33** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 1 | 1 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 1 | 2 | 4 | 0 | 2 | 0 |
-| last180d | 2026-07-02 | 1 | 7 | 8 | 0 | 4 | 0 |
-| 360d | 2026-01-03 | 3 | 18 | 10 | 4 | 6 | 0 |
-| last720d | 2025-01-08 | 9 | 46 | 11 | 7 | 11 | 68 |
+| 30d | 2026-11-30 | 1 | 1 | 3 | 0 | 0 | 3 |
+| last60d | 2026-10-31 | 1 | 1 | 4 | 0 | 0 | 3 |
+| 90d | 2026-10-01 | 1 | 2 | 4 | 0 | 2 | 4 |
+| last180d | 2026-07-03 | 1 | 7 | 8 | 0 | 4 | 8 |
+| 360d | 2026-01-04 | 3 | 18 | 10 | 4 | 6 | 32 |
+| last720d | 2025-01-09 | 8 | 46 | 11 | 7 | 11 | 63 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for kubie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:29Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:02Z._
